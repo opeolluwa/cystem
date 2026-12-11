@@ -1,6 +1,6 @@
 #include <iostream>
 import math;
-
+import <iostream>;
 /**
 *  cmake -S . -B cmake-build-debug \
   -G Ninja \
