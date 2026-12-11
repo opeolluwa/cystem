@@ -1,0 +1,11 @@
+# ninja log v7
+13	224	1797003087658434798	CMakeFiles/c20_modules.dir/math.cppm.o.ddi	ed67e93237c3052c
+11	316	1797003087656898005	CMakeFiles/c20_modules.dir/main.cpp.o.ddi	5a871ded37ef6190
+316	350	1797003087994577317	CMakeFiles/c20_modules.dir/CXX.dd	7bcd61751ea28485
+316	350	1797003087994577317	CMakeFiles/c20_modules.dir/CXXModules.json	7bcd61751ea28485
+316	350	1797003087994577317	CMakeFiles/c20_modules.dir/main.cpp.o.modmap	7bcd61751ea28485
+316	350	1797003087994577317	CMakeFiles/c20_modules.dir/math.cppm.o.modmap	7bcd61751ea28485
+350	468	1797003088112265620	CMakeFiles/c20_modules.dir/math.cppm.o	bfe9ce666000f7b
+350	468	1797003088112265620	CMakeFiles/c20_modules.dir/math.pcm	bfe9ce666000f7b
+468	737	1797003088113945788	CMakeFiles/c20_modules.dir/main.cpp.o	986196ca88349c55
+738	1068	1797003088383860422	c20_modules	923839f351fa2514
