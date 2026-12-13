@@ -1,0 +1,24 @@
+# ninja log v7
+1	55	1797121290040176272	CMakeFiles/c23_hello_world.dir/main.cpp.o.ddi	6b519f0f9d714ef4
+1	74	1797121290039720355	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o.ddi	45fce8bf4a041355
+1	141	1797121290040009939	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o.ddi	92fdd6c8868442e
+141	152	1797121290190393158	CMakeFiles/@cmake_cxx_std.dir/CXX.dd	78d929c44854d411
+141	152	1797121290190393158	CMakeFiles/@cmake_cxx_std.dir/CXXModules.json	78d929c44854d411
+141	152	1797121290190393158	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o.modmap	78d929c44854d411
+141	152	1797121290190393158	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o.modmap	78d929c44854d411
+152	163	1797121290201729264	CMakeFiles/c23_hello_world.dir/CXX.dd	2f1a73397bf40607
+152	163	1797121290201729264	CMakeFiles/c23_hello_world.dir/CXXModules.json	2f1a73397bf40607
+152	163	1797121290201729264	CMakeFiles/c23_hello_world.dir/main.cpp.o.modmap	2f1a73397bf40607
+152	1714	1797121291744773112	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm.o	7960ad87aeeba37f
+152	1714	1797121291744773112	CMakeFiles/@cmake_cxx_std.dir/std.pcm	7960ad87aeeba37f
+1717	1812	1797121291755934927	CMakeFiles/c23_hello_world.dir/main.cpp.o	e05db1ddf5acbcc
+1717	1833	1797121291869873989	CMakeFiles/@cmake_cxx_std.dir/opt/homebrew/opt/llvm/share/libc++/v1/std.compat.cppm.o	1aa0887f8ef7c748
+1717	1833	1797121291869873989	CMakeFiles/@cmake_cxx_std.dir/std.compat.pcm	1aa0887f8ef7c748
+1833	1888	1797121291872111577	lib@cmake_cxx_std.a	4b5f0802ddaec461
+1888	1977	1797121291926567686	c23_hello_world	d6e7d73066ba38fe
+10	174	1797121345396759168	CMakeFiles/c23_hello_world.dir/main.cpp.o.ddi	6b519f0f9d714ef4
+174	186	1797121345561049664	CMakeFiles/c23_hello_world.dir/CXX.dd	2f1a73397bf40607
+174	186	1797121345561049664	CMakeFiles/c23_hello_world.dir/CXXModules.json	2f1a73397bf40607
+174	186	1797121345561049664	CMakeFiles/c23_hello_world.dir/main.cpp.o.modmap	2f1a73397bf40607
+186	648	1797121345573129522	CMakeFiles/c23_hello_world.dir/main.cpp.o	e05db1ddf5acbcc
+648	810	1797121346035016199	c23_hello_world	d6e7d73066ba38fe

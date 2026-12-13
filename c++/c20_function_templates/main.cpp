@@ -1,6 +1,7 @@
+#include <concepts>
 #include <iostream>
 
-template<typename T>
+template<typename T> requires std::equality_comparable<T> && std::totally_ordered
 T larger(T a, T b);
 
 int main() {
